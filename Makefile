@@ -2,7 +2,7 @@
 #
 # Compila os dois programas do projeto, "gerar" e "extrair", que compartilham
 # a biblioteca ean8.c. Cada programa é compilado separadamente.
-#
+# 
 # Uso:
 #   make          compila gerar e extrair
 #   make gerar    compila apenas o gerar
