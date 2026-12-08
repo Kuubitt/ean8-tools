@@ -1,13 +1,13 @@
 // gerar.c
 //
-// Programa que gera uma imagem PBM (P1) contendo o código de barras EAN-8 de
+// programa que gera uma imagem PBM (P1) contendo o código de barras EAN-8 de
 // um identificador.
 //
-// Uso:
+// uso:
 //   ./gerar <identificador_8_digitos> [espacamento_lateral] [pixels_por_area]
 //           [altura_codigo] [arquivo_saida]
 //
-// Somente o identificador é obrigatório. Os demais argumentos, se omitidos,
+// somente o identificador é obrigatório. Os demais argumentos, se omitidos
 // assumem os valores padrão definidos abaixo.
 
 #include "ean8.h"
@@ -29,14 +29,14 @@ static void exibir_uso(const char *prog) {
             prog);
 }
 
-// Converte um texto em inteiro positivo (de 1 a 10000).
-// Retorna false se o texto estiver vazio, tiver algo que não seja dígito ou
-// estiver fora do intervalo. O resultado é entregue em *valor_out.
+// converte um texto em inteiro positivo (de 1 a 10000)
+// retorna false se o texto estiver vazio, tiver algo que não seja dígito ou
+// estiver fora do intervalo. O resultado é entregue em *valor_out
 static bool parse_inteiro_positivo(const char *str, int *valor_out) {
     if (!str || *str == '\0') {
         return false;
     }
-    // Garante que todos os caracteres são dígitos (rejeita sinal, letras...)
+// Garante que todos os caracteres são dígitos (rejeita sinal, letras...)
     for (const char *p = str; *p; p++) {
         if (!isdigit((unsigned char)*p)) {
             return false;
