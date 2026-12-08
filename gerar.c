@@ -8,7 +8,7 @@
 //           [altura_codigo] [arquivo_saida]
 //
 // somente o identificador é obrigatório. Os demais argumentos, se omitidos
-// assumem os valores padrão definidos abaixo.
+// assumem os valores padrão definidos abaixo
 
 #include "ean8.h"
 #include <ctype.h>
