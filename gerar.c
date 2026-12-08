@@ -143,7 +143,7 @@ int main(int argc, char *argv[]) {
         return 1;
     }
 
-    /* A matriz já vem inicializada com 0 (branco) via calloc */
+    /* A matriz já vem inicializada com 0 (branco) via calloc */ 
     for (int y = espacamento; y < espacamento + altura_codigo; y++) {
         for (int m = 0; m < EAN8_MODULOS_TOTAIS; m++) {
             int bit = (sequencia[m] == '1') ? 1 : 0;
