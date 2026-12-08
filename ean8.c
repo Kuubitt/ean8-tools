@@ -80,7 +80,7 @@ static int proximo_token_pbm(FILE *fp, char *buf, size_t tam_buf) {
     int c;
     while ((c = fgetc(fp)) != EOF) {
         if (c == '#') {
-            /* Ignora comentários até ao fim da linha */
+            /* Ignora comentários até ao fim da linha */ 
             while ((c = fgetc(fp)) != EOF && c != '\n') {
             }
         } else if (!isspace(c)) {
