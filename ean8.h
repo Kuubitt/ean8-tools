@@ -11,7 +11,7 @@
 typedef struct {
     int largura;
     int altura;
-    int **pixeis; /* Matriz dinâmica [altura][largura] com valores 0 ou 1 */
+    int **pixeis; /* Matriz dinâmica [altura][largura] com valores 0 ou 1 */ 
 } ImagemPBM;
 
 /* Gestão de memória para imagens PBM */
